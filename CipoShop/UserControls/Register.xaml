@@ -1,0 +1,71 @@
+﻿<Window x:Class="CipoShop.UserControls.Register"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CipoShop.UserControls"
+        mc:Ignorable="d"
+        Title="Regisztrációs oldal" Height="450" Width="1200">
+    <WrapPanel>
+        <DataGrid
+        x:Name="datagridFelhasznalok"
+        Width="550"
+        Height="430"
+        AutoGenerateColumns="False"
+        CanUserAddRows="False"
+        CanUserDeleteRows="False"
+        IsReadOnly="True"
+        
+        HorizontalAlignment="left">
+            <DataGrid.Columns>
+                <DataGridTextColumn Binding="{Binding Id}" Header="ID" Width="25" />
+                <DataGridTextColumn Binding="{Binding FelhasznaloNev}" Header="Felhasználónév:" Width="70"/>
+                <DataGridTextColumn Binding="{Binding Jelszo}" Header="Jelszó:" Width="45"/>
+
+                <DataGridTextColumn Binding="{Binding TeljesNev}" Header="Teljes név:" Width="65"/>
+                <DataGridTextColumn Binding="{Binding Szerepkor}" Header="Szerepkör Id:" Width="80"/>
+                <DataGridTextColumn Binding="{Binding SzerepkorNev}" Header="Szerepkör név:" Width="90"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <StackPanel Width="300" Background="LightGray" Margin="30">
+                <TextBlock>Felhasználónév:</TextBlock>
+                <TextBox x:Name="felhasznalonevText" />
+                <TextBlock>
+                Teljes név:
+                </TextBlock>
+                <TextBox x:Name="teljesnevText" />
+                <TextBlock>Jelszó:</TextBlock>
+                <PasswordBox x:Name="jelszoText" />
+                <TextBlock>Szerepkör</TextBlock>
+                <ComboBox x:Name="szerepkorComboBox" />
+            </StackPanel>
+        <StackPanel>
+            <Button
+                x:Name="mentesBtn"
+                Width="200"
+                Background="Green"
+                Click="mentesBtn_Click"
+                Content="Mentés"
+                Foreground="White"
+                Visibility="Visible"
+                Margin="-15, 30, 0, 0"/>
+            <Button
+                x:Name="torlesBtn"
+                Width="200"
+                Background="Red"
+                Click="torlesBtn_Click"
+                Content="Törlés"
+                Foreground="White"
+                Visibility="Hidden"
+                Margin="-15, 30, 0, 0"/>
+            <Button
+                x:Name="modBtn"
+                Width="200"
+                Background="Yellow"
+                Click="modBtn_Click"
+                Content="Módosítás"
+                Visibility="Hidden"
+                Margin="-15, 30, 0, 0"/>
+        </StackPanel>
+    </WrapPanel>
+</Window>
