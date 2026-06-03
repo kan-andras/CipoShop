@@ -15,7 +15,7 @@
         CanUserAddRows="False"
         CanUserDeleteRows="False"
         IsReadOnly="True"
-        
+        SelectionChanged="datagridFelhasznalok_SelectionChanged"
         HorizontalAlignment="left">
             <DataGrid.Columns>
                 <DataGridTextColumn Binding="{Binding Id}" Header="ID" Width="25" />

@@ -5,8 +5,53 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:CipoShop"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
-
-    </Grid>
+        Title="Fő ablak" Height="450" Width="800">
+    <Window.Resources>
+        <ResourceDictionary Source="Resources/ListItem.xaml" />
+    </Window.Resources>
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Top">
+            <TextBlock
+                HorizontalAlignment="Center"
+                VerticalAlignment="Top"
+                FontSize="25"
+                FontWeight="Bold"
+                Text="Cipő shop center"
+                Foreground="Black"/>
+        </StackPanel>
+        <ListView DockPanel.Dock="Top">
+            <ListViewItem
+                    x:Name="diakMenu"
+                    Content="Diák ok"
+                    MouseLeftButtonUp="diakMenu_MouseLeftButtonUp"
+                    Style="{StaticResource ResourceKey=ListItemStyle}" />
+            <ListViewItem
+        x:Name="tanarMenu"
+        Content="Tanárok"
+        MouseLeftButtonUp="tanarMenu_MouseLeftButtonUp"
+        Style="{StaticResource ResourceKey=ListItemStyle}" />
+            <ListViewItem
+        x:Name="osztalyMenu"
+        Content="Osztályok"
+        MouseLeftButtonUp="osztalyMenu_MouseLeftButtonUp"
+        Style="{StaticResource ResourceKey=ListItemStyle}" />
+            <ListViewItem
+        x:Name="termekMenu"
+        Content="Termek"
+        MouseLeftButtonUp="termekMenu_MouseLeftButtonUp"
+        Style="{StaticResource ResourceKey=ListItemStyle}" />
+            <ListViewItem
+        x:Name="felhasznalokMenu"
+        Content="Felhasználók"
+        MouseLeftButtonUp="felhasznalokMenu_MouseLeftButtonUp"
+        Style="{StaticResource ResourceKey=ListItemStyle}" />
+            <ListViewItem
+        x:Name="kilepesMenu"
+        Background="Red"
+        Content="Bezárás"
+        Foreground="White"
+        MouseLeftButtonUp="kilepesMenu_MouseLeftButtonUp"
+        Style="{StaticResource ResourceKey=ListItemStyle}" />
+        </ListView>
+    </DockPanel>
 </Window>
