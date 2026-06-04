@@ -1,4 +1,5 @@
-﻿using eKreta.Models;
+﻿using eKreta;
+using eKreta.Models;
 using eKreta.Services;
 using System;
 using System.Collections.Generic;
@@ -105,6 +106,13 @@ namespace CipoShop.UserControls
             felhasznaloRepo.Update(kivalasztottFelhasznalo);
 
             AdatbazisLekerdezes();
+        }
+
+        private void backtoLogin_Click(object sender, RoutedEventArgs e)
+        {
+            UserLogin userLogin = new UserLogin();
+            userLogin.Show();
+            this.Close();
         }
     }
 }

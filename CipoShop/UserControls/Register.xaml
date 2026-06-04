@@ -37,7 +37,7 @@
                 <TextBlock>Jelszó:</TextBlock>
                 <PasswordBox x:Name="jelszoText" />
                 <TextBlock>Szerepkör</TextBlock>
-                <ComboBox x:Name="szerepkorComboBox" />
+                <ComboBox x:Name="szerepkorComboBox"/>
             </StackPanel>
         <StackPanel>
             <Button
@@ -65,7 +65,23 @@
                 Click="modBtn_Click"
                 Content="Módosítás"
                 Visibility="Hidden"
-                Margin="-15, 30, 0, 0"/>
+                Margin="-15, 10, 0, 0"/>
+            <Button x:Name="backtoLogin" 
+                    Margin="-15, 10, 0, 0"
+                    Width="200"
+                    Visibility="Visible"
+                    Content="Vissza a bejelentkezéshez"
+                    Foreground="White"
+                    BorderBrush="Black"
+                    Click="backtoLogin_Click"
+                    >
+                <Button.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="LightBlue" Offset="0.0" />
+                        <GradientStop Color="LightPink" Offset="1.0" />
+                    </LinearGradientBrush>
+                </Button.Background>
+            </Button>
         </StackPanel>
     </WrapPanel>
 </Window>

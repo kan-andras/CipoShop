@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using CipoShop.UserControls;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -19,6 +20,31 @@ namespace CipoShop
         public MainWindow()
         {
             InitializeComponent();
+        }
+
+        private void felhasznaloMenu_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+        {
+            contentPanel.Children.Clear();
+
+            // A UserProfile oldal betöltése
+            UserControlProfile userProfilePage = new UserControlProfile();
+            contentPanel.Children.Add(userProfilePage);
+        }
+
+        private void rendeles_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+        {
+            UserControlRendeles rendelespage = new UserControlRendeles();
+            contentPanel.Children.Clear();
+        }
+
+        private void OsszegzesMenu_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+        {
+
+        }
+
+        private void kilepesMenu_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+        {
+            App.Current.Shutdown();
         }
     }
 }

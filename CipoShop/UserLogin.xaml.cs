@@ -34,6 +34,7 @@ namespace eKreta
 
                         if (user.Jelszo == jelszoInput)
                         {
+                            App.CurrentUser = user;
                             // Sikeres belépés esetén, megnyitjuk főmenüt. 
                             MainWindow mainWindow = new MainWindow();
                             mainWindow.Show();

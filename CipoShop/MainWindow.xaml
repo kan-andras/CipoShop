@@ -5,10 +5,16 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:CipoShop"
         mc:Ignorable="d"
-        Title="Fő ablak" Height="450" Width="800">
+        Title="Fő ablak" Height="550" Width="800">
     <Window.Resources>
         <ResourceDictionary Source="Resources/ListItem.xaml" />
     </Window.Resources>
+    <Window.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="LightBlue" Offset="0.0" />
+            <GradientStop Color="LightPink" Offset="1.0" />
+        </LinearGradientBrush>
+    </Window.Background>
     <DockPanel>
         <StackPanel DockPanel.Dock="Top">
             <TextBlock
@@ -20,38 +26,47 @@
                 Foreground="Black"/>
         </StackPanel>
         <ListView DockPanel.Dock="Top">
+            <ListView.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="LightBlue" Offset="0.0" />
+                    <GradientStop Color="LightPink" Offset="1.0" />
+                </LinearGradientBrush>
+            </ListView.Background>
+            
+            <ListView.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Center"/>
+                </ItemsPanelTemplate>
+            </ListView.ItemsPanel>
+
             <ListViewItem
-                    x:Name="diakMenu"
-                    Content="Diák ok"
-                    MouseLeftButtonUp="diakMenu_MouseLeftButtonUp"
+                    x:Name="felhasznaloMenu"
+                    Content="Felhasználói fiók"
+                    MouseLeftButtonUp="felhasznaloMenu_MouseLeftButtonUp"
+                    Height="50"
                     Style="{StaticResource ResourceKey=ListItemStyle}" />
             <ListViewItem
-        x:Name="tanarMenu"
-        Content="Tanárok"
-        MouseLeftButtonUp="tanarMenu_MouseLeftButtonUp"
-        Style="{StaticResource ResourceKey=ListItemStyle}" />
+                x:Name="RendelesMenu"
+                Content="Rendelés"
+                MouseLeftButtonUp="rendeles_MouseLeftButtonUp"
+                Height="50"
+                Style="{StaticResource ResourceKey=ListItemStyle}" />
             <ListViewItem
-        x:Name="osztalyMenu"
-        Content="Osztályok"
-        MouseLeftButtonUp="osztalyMenu_MouseLeftButtonUp"
-        Style="{StaticResource ResourceKey=ListItemStyle}" />
+                x:Name="OsszegzesMenu"
+                Content="Összegzés"
+                Height="50"
+                MouseLeftButtonUp="OsszegzesMenu_MouseLeftButtonUp"
+                Style="{StaticResource ResourceKey=ListItemStyle}" />
             <ListViewItem
-        x:Name="termekMenu"
-        Content="Termek"
-        MouseLeftButtonUp="termekMenu_MouseLeftButtonUp"
-        Style="{StaticResource ResourceKey=ListItemStyle}" />
-            <ListViewItem
-        x:Name="felhasznalokMenu"
-        Content="Felhasználók"
-        MouseLeftButtonUp="felhasznalokMenu_MouseLeftButtonUp"
-        Style="{StaticResource ResourceKey=ListItemStyle}" />
-            <ListViewItem
-        x:Name="kilepesMenu"
-        Background="Red"
-        Content="Bezárás"
-        Foreground="White"
-        MouseLeftButtonUp="kilepesMenu_MouseLeftButtonUp"
-        Style="{StaticResource ResourceKey=ListItemStyle}" />
+                x:Name="kilepesMenu"
+                Background="Red"
+                Content="Bezárás"
+                Height="50"
+                Foreground="White"
+                MouseLeftButtonUp="kilepesMenu_MouseLeftButtonUp"
+                Style="{StaticResource ResourceKey=ListItemStyle}" />
         </ListView>
+        <StackPanel x:Name="contentPanel" Margin="20" HorizontalAlignment="Center" VerticalAlignment="Center"></StackPanel>
     </DockPanel>
+    
 </Window>
