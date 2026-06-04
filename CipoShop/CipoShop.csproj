@@ -9,7 +9,19 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Images\Adidas_logo.png" />
+    <None Remove="Images\Dorko_logo.png" />
+    <None Remove="Images\Nike-Logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="sqlite-net-pcl" Version="1.9.172" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Adidas_logo.png" />
+    <Resource Include="Images\Dorko_logo.png" />
+    <Resource Include="Images\Nike-Logo.png" />
   </ItemGroup>
 
 </Project>

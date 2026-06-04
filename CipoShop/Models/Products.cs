@@ -14,6 +14,18 @@ namespace CipoShop.Models
         
         }
 
+        public Products(int id, string termekNev, string leiras, decimal ar, int mennyiseg, string marka, double suly, string imagePath, bool elerhetoe)
+        {
+            Id = id;
+            TermekNev = termekNev;
+            Leiras = leiras;
+            Ar = ar;
+            Mennyiseg = mennyiseg;
+            Marka = marka;
+            Suly = suly;
+            ImagePath = imagePath;
+            Elerhetoe = elerhetoe;
+        }
 
         [PrimaryKey, AutoIncrement]
         public int Id { get; set; }
@@ -23,18 +35,9 @@ namespace CipoShop.Models
         public int Mennyiseg;
         public string Marka;
         public double Suly;
+        public string ImagePath { get; set; } 
         public bool Elerhetoe;
 
-        public Products(int id, string termekNev, string leiras, decimal ar, int mennyiseg, string marka, double suly, bool elerhetoe)
-        {
-            Id = id;
-            TermekNev = termekNev;
-            Leiras = leiras;
-            Ar = ar;
-            Mennyiseg = mennyiseg;
-            Marka = marka;
-            Suly = suly;
-            Elerhetoe = elerhetoe;
-        }
+        
     }
 }

@@ -33,8 +33,9 @@ namespace CipoShop
 
         private void rendeles_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
         {
-            UserControlRendeles rendelespage = new UserControlRendeles();
             contentPanel.Children.Clear();
+            UserControlRendeles rendelespage = new UserControlRendeles();
+            contentPanel.Children.Add(rendelespage);
         }
 
         private void OsszegzesMenu_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)

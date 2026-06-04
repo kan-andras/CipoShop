@@ -5,8 +5,9 @@
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
              xmlns:local="clr-namespace:CipoShop.UserControls"
              mc:Ignorable="d" 
-             d:DesignHeight="450" d:DesignWidth="800">
+             d:DesignHeight="500" d:DesignWidth="500">
     <Grid>
+        
         <Grid.Background>
             <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
                 <GradientStop Color="LightBlue" Offset="0.0" />
@@ -14,37 +15,32 @@
             </LinearGradientBrush>
         </Grid.Background>
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="*" />
-            <ColumnDefinition Width="*" />
-            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="*" />
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
-        <StackPanel Grid.Row="1" Grid.Column="0" Margin="20">
-            <Image Source="Images/Adidas_logo.png" Height="100" Margin="0,0,0,10">
-                <Image.Style>
+
+        <!-- Adidas -->
+        <StackPanel Grid.Row="1" Grid.Column="0" Margin="30">
+            <Image Source="/Images/Adidas_logo.png" Height="100" Margin="0,0,0,10" x:Name="Adidas">
+                
+                    <Image.Style>
                     <Style TargetType="Image">
                         <Setter Property="Effect">
                             <Setter.Value>
-                                <DropShadowEffect 
-                        Color="Transparent" 
-                        ShadowDepth="0" 
-                        BlurRadius="0" 
-                        Opacity="0"/>
+                                <DropShadowEffect Color="Transparent" ShadowDepth="0" BlurRadius="0" Opacity="0"/>
                             </Setter.Value>
                         </Setter>
                         <Style.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
                                 <Setter Property="Effect">
                                     <Setter.Value>
-                                        <DropShadowEffect 
-                                Color="#FFD700" 
-                                ShadowDepth="0" 
-                                BlurRadius="20" 
-                                Opacity="0.8"/>
+                                        <DropShadowEffect Color="#FFD700" ShadowDepth="0" BlurRadius="20" Opacity="0.8"/>
                                     </Setter.Value>
                                 </Setter>
                             </Trigger>
@@ -53,28 +49,22 @@
                 </Image.Style>
             </Image>
         </StackPanel>
-        <StackPanel Grid.Row="1" Grid.Column="1" Margin="20">
-            <Image Source="Images/Nike-Logo.png" Height="100" Margin="0,0,0,10">
+
+        <!-- Nike -->
+        <StackPanel Grid.Row="1" Grid.Column="1" Margin="30">
+            <Image Source="/Images/Nike-Logo.png" Height="100" Margin="10,0,0,10" x:Name="Nike">
                 <Image.Style>
                     <Style TargetType="Image">
                         <Setter Property="Effect">
                             <Setter.Value>
-                                <DropShadowEffect 
-                        Color="Transparent" 
-                        ShadowDepth="0" 
-                        BlurRadius="0" 
-                        Opacity="0"/>
+                                <DropShadowEffect Color="Transparent" ShadowDepth="0" BlurRadius="0" Opacity="0"/>
                             </Setter.Value>
                         </Setter>
                         <Style.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
                                 <Setter Property="Effect">
                                     <Setter.Value>
-                                        <DropShadowEffect 
-                                Color="#FFD700" 
-                                ShadowDepth="0" 
-                                BlurRadius="20" 
-                                Opacity="0.8"/>
+                                        <DropShadowEffect Color="#FFD700" ShadowDepth="0" BlurRadius="20" Opacity="0.8"/>
                                     </Setter.Value>
                                 </Setter>
                             </Trigger>
@@ -83,28 +73,22 @@
                 </Image.Style>
             </Image>
         </StackPanel>
-        <StackPanel Grid.Row="1" Grid.Column="2" Margin="20">
-            <Image Source="Images/Dorko_logo.png" Height="100" Margin="0,0,0,10">
+
+        <!-- Dorko -->
+        <StackPanel Grid.Row="1" Grid.Column="2" Margin="30">
+            <Image Source="/Images/Dorko_logo.png" Height="100" Margin="0,0,0,10" x:Name="Dorko">
                 <Image.Style>
                     <Style TargetType="Image">
                         <Setter Property="Effect">
                             <Setter.Value>
-                                <DropShadowEffect 
-                        Color="Transparent" 
-                        ShadowDepth="0" 
-                        BlurRadius="0" 
-                        Opacity="0"/>
+                                <DropShadowEffect Color="Transparent" ShadowDepth="0" BlurRadius="0" Opacity="0"/>
                             </Setter.Value>
                         </Setter>
                         <Style.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
                                 <Setter Property="Effect">
                                     <Setter.Value>
-                                        <DropShadowEffect 
-                                Color="#FFD700" 
-                                ShadowDepth="0" 
-                                BlurRadius="20" 
-                                Opacity="0.8"/>
+                                        <DropShadowEffect Color="#FFD700" ShadowDepth="0" BlurRadius="20" Opacity="0.8"/>
                                     </Setter.Value>
                                 </Setter>
                             </Trigger>
@@ -113,5 +97,6 @@
                 </Image.Style>
             </Image>
         </StackPanel>
+        
     </Grid>
 </UserControl>
