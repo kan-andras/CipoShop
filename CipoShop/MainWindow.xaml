@@ -52,12 +52,7 @@
                 MouseLeftButtonUp="rendeles_MouseLeftButtonUp"
                 Height="50"
                 Style="{StaticResource ResourceKey=ListItemStyle}" />
-            <ListViewItem
-                x:Name="OsszegzesMenu"
-                Content="Összegzés"
-                Height="50"
-                MouseLeftButtonUp="OsszegzesMenu_MouseLeftButtonUp"
-                Style="{StaticResource ResourceKey=ListItemStyle}" />
+            
             <ListViewItem
                 x:Name="kilepesMenu"
                 Background="Red"

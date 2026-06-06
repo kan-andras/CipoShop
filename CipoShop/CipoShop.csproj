@@ -9,9 +9,21 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Images\adidasCEOSTREETTALKBOLD.jpg" />
+    <None Remove="Images\adidasHoopsClassic.jpg" />
+    <None Remove="Images\adidasultimashow.jpg" />
     <None Remove="Images\Adidas_logo.png" />
+    <None Remove="Images\dorko1.jpg" />
+    <None Remove="Images\dorko1.png" />
+    <None Remove="Images\dorko2.jpg" />
+    <None Remove="Images\dorko2.png" />
+    <None Remove="Images\dorko3.jpg" />
+    <None Remove="Images\dorko3.png" />
     <None Remove="Images\Dorko_logo.png" />
     <None Remove="Images\Nike-Logo.png" />
+    <None Remove="Images\nikeairforce1.jpg" />
+    <None Remove="Images\nikeairmax90.jpg" />
+    <None Remove="Images\nikeractinfinityrun.jpg" />
   </ItemGroup>
 
   <ItemGroup>
@@ -19,9 +31,18 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Images\adidasCEOSTREETTALKBOLD.jpg" />
+    <Resource Include="Images\adidasHoopsClassic.jpg" />
+    <Resource Include="Images\adidasultimashow.jpg" />
     <Resource Include="Images\Adidas_logo.png" />
+    <Resource Include="Images\dorko1.jpg" />
+    <Resource Include="Images\dorko2.jpg" />
+    <Resource Include="Images\dorko3.jpg" />
     <Resource Include="Images\Dorko_logo.png" />
     <Resource Include="Images\Nike-Logo.png" />
+    <Resource Include="Images\nikeairforce1.jpg" />
+    <Resource Include="Images\nikeairmax90.jpg" />
+    <Resource Include="Images\nikeractinfinityrun.jpg" />
   </ItemGroup>
 
 </Project>

@@ -1,0 +1,29 @@
+﻿<Window x:Class="CipoShop.NikeShoesRendeles"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CipoShop"
+        mc:Ignorable="d"
+        Title="Nike cipők rendelése" Height="550" Width="900">
+    <Grid Margin="20">
+        <StackPanel>
+            <!-- Fejléc -->
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                <TextBlock Text="Nike Cipők" 
+                       FontSize="28" 
+                       FontWeight="Bold" 
+                       VerticalAlignment="Center"
+                       Foreground="Black"
+                       Margin="0,0,20,0"/>
+            </StackPanel>
+
+            <!-- Termékek -->
+            <ScrollViewer Height="500">
+                <StackPanel x:Name="ProductsStackPanel" Orientation="Horizontal" Margin="0">
+                    <!-- Itt jelennek meg a termékek -->
+                </StackPanel>
+            </ScrollViewer>
+        </StackPanel>
+    </Grid>
+</Window>

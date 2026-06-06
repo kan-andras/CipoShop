@@ -6,8 +6,15 @@
              xmlns:local="clr-namespace:CipoShop.UserControls"
              mc:Ignorable="d" 
              d:DesignHeight="500" d:DesignWidth="500">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Resources/ButtonStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
     <Grid>
-        
+        <!--Grid beállítása-->
         <Grid.Background>
             <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
                 <GradientStop Color="LightBlue" Offset="0.0" />
@@ -25,10 +32,10 @@
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <!-- Adidas -->
+        <!-- Adidas logo kódja ide -->
         <StackPanel Grid.Row="1" Grid.Column="0" Margin="30">
-            <Image Source="/Images/Adidas_logo.png" Height="100" Margin="0,0,0,10" x:Name="Adidas">
-                
+            <Button Background="Transparent" x:Name="AdidasBtn" Click="AdidasBtn_Click" BorderThickness="0" Style="{StaticResource NoHoverButtonStyle}">
+                <Image Source="/Images/Adidas_logo.png" Height="100" Margin="0,0,0,10" x:Name="Adidas">
                     <Image.Style>
                     <Style TargetType="Image">
                         <Setter Property="Effect">
@@ -48,55 +55,60 @@
                     </Style>
                 </Image.Style>
             </Image>
+            </Button>
+
         </StackPanel>
 
-        <!-- Nike -->
+        <!-- Nike logó kódja -->
         <StackPanel Grid.Row="1" Grid.Column="1" Margin="30">
-            <Image Source="/Images/Nike-Logo.png" Height="100" Margin="10,0,0,10" x:Name="Nike">
-                <Image.Style>
-                    <Style TargetType="Image">
-                        <Setter Property="Effect">
-                            <Setter.Value>
-                                <DropShadowEffect Color="Transparent" ShadowDepth="0" BlurRadius="0" Opacity="0"/>
-                            </Setter.Value>
-                        </Setter>
-                        <Style.Triggers>
-                            <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Effect">
-                                    <Setter.Value>
-                                        <DropShadowEffect Color="#FFD700" ShadowDepth="0" BlurRadius="20" Opacity="0.8"/>
-                                    </Setter.Value>
-                                </Setter>
-                            </Trigger>
-                        </Style.Triggers>
-                    </Style>
-                </Image.Style>
-            </Image>
+            <Button Background="Transparent" x:Name="NikeBtn" Click="NikeBtn_Click" BorderThickness="0" Style="{StaticResource NoHoverButtonStyle}">
+                <Image Source="/Images/Nike-Logo.png" Height="100" Margin="10,0,0,10" x:Name="Nike">
+                    <Image.Style>
+                        <Style TargetType="Image">
+                            <Setter Property="Effect">
+                                <Setter.Value>
+                                    <DropShadowEffect Color="Transparent" ShadowDepth="0" BlurRadius="0" Opacity="0"/>
+                                </Setter.Value>
+                            </Setter>
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Effect">
+                                        <Setter.Value>
+                                            <DropShadowEffect Color="#FFD700" ShadowDepth="0" BlurRadius="20" Opacity="0.8"/>
+                                        </Setter.Value>
+                                    </Setter>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Image.Style>
+                </Image>
+            </Button>
         </StackPanel>
 
-        <!-- Dorko -->
+        <!-- Dorko logó kódja-->
         <StackPanel Grid.Row="1" Grid.Column="2" Margin="30">
-            <Image Source="/Images/Dorko_logo.png" Height="100" Margin="0,0,0,10" x:Name="Dorko">
-                <Image.Style>
-                    <Style TargetType="Image">
-                        <Setter Property="Effect">
-                            <Setter.Value>
-                                <DropShadowEffect Color="Transparent" ShadowDepth="0" BlurRadius="0" Opacity="0"/>
-                            </Setter.Value>
-                        </Setter>
-                        <Style.Triggers>
-                            <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Effect">
-                                    <Setter.Value>
-                                        <DropShadowEffect Color="#FFD700" ShadowDepth="0" BlurRadius="20" Opacity="0.8"/>
-                                    </Setter.Value>
-                                </Setter>
-                            </Trigger>
-                        </Style.Triggers>
-                    </Style>
-                </Image.Style>
-            </Image>
+            <Button Background="Transparent" x:Name="DorkoBtn" Click="DorkoBtn_Click" BorderThickness="0" Style="{StaticResource NoHoverButtonStyle}">
+                <Image Source="/Images/Dorko_logo.png" Height="100" Margin="0,0,0,10" x:Name="Dorko">
+                    <Image.Style>
+                        <Style TargetType="Image">
+                            <Setter Property="Effect">
+                                <Setter.Value>
+                                    <DropShadowEffect Color="Transparent" ShadowDepth="0" BlurRadius="0" Opacity="0"/>
+                                </Setter.Value>
+                            </Setter>
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Effect">
+                                        <Setter.Value>
+                                            <DropShadowEffect Color="#FFD700" ShadowDepth="0" BlurRadius="20" Opacity="0.8"/>
+                                        </Setter.Value>
+                                    </Setter>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </Image.Style>
+                </Image>
+            </Button>
         </StackPanel>
-        
     </Grid>
 </UserControl>

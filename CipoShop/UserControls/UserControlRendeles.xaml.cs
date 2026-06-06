@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Threading.Channels;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
@@ -23,6 +24,27 @@ namespace CipoShop.UserControls
         public UserControlRendeles()
         {
             InitializeComponent();
+        }
+
+        private void AdidasBtn_Click(object sender, RoutedEventArgs e)
+        {
+            AdidasShoesRendeles adidasWindow = new AdidasShoesRendeles();
+            adidasWindow.Show();
+            this.Visibility = Visibility.Collapsed;
+        }
+
+        private void NikeBtn_Click(object sender, RoutedEventArgs e)
+        {
+            NikeShoesRendeles nikeWindow = new NikeShoesRendeles();
+            nikeWindow.Show();
+            this.Visibility = Visibility.Collapsed;
+        }
+
+        private void DorkoBtn_Click(object sender, RoutedEventArgs e)
+        {
+            DrkShoesRendeles dorkoWindow = new DrkShoesRendeles();
+            dorkoWindow.Show();
+            this.Visibility = Visibility.Collapsed;
         }
     }
 }

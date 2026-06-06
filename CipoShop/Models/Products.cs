@@ -29,15 +29,15 @@ namespace CipoShop.Models
 
         [PrimaryKey, AutoIncrement]
         public int Id { get; set; }
-        public string TermekNev;
-        public string Leiras;
-        public decimal Ar;
-        public int Mennyiseg;
-        public string Marka;
-        public double Suly;
+        public string TermekNev { get; set; }
+        public string Leiras { get; set; }
+        public decimal Ar { get; set; }
+        public int Mennyiseg { get; set; }
+        public string Marka { get; set; }
+        public double Suly { get; set; }
         public string ImagePath { get; set; } 
-        public bool Elerhetoe;
+        public bool Elerhetoe { get; set; }
 
-        
+
     }
 }
