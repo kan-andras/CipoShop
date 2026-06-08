@@ -48,6 +48,12 @@ namespace CipoShop.UserControls
 
         private void EditButton_Click(object sender, System.Windows.RoutedEventArgs e)
         {
+            if(Szerepkor.Admin.ToString() != tbSzerepkorNev.Text)
+            {
+                MessageBox.Show("Csak adminisztrátorok szerkeszthetik a profiljukat.");
+                return;
+            }
+            
             // Itt nyitnál meg egy szerkesztő ablakot
             MessageBox.Show("Szerkesztés funkció még nincs implementálva");
         }

@@ -6,7 +6,8 @@
         xmlns:local="clr-namespace:CipoShop"
         mc:Ignorable="d"
         Title="Fő ablak" Height="550" Width="800"
-        WindowStartupLocation="CenterScreen">
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None">
     <Window.Resources>
         <ResourceDictionary Source="Resources/ListItem.xaml" />
     </Window.Resources>

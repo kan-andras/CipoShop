@@ -5,7 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:CipoShop"
         mc:Ignorable="d"
-        Title="ThanksWindow" Height="600" Width="800">
+        Title="ThanksWindow" Height="600" Width="800"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None">
     <Window.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
