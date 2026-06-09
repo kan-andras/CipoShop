@@ -1,4 +1,5 @@
 ﻿using CipoShop.UserControls;
+using eKreta.Models;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
@@ -17,6 +18,7 @@ namespace CipoShop
     /// </summary>
     public partial class MainWindow : Window
     {
+        private Felhasznalo currentUser;
         public MainWindow()
         {
             InitializeComponent();
@@ -24,6 +26,7 @@ namespace CipoShop
 
         private void felhasznaloMenu_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
         {
+            currentUser = App.CurrentUser;
             contentPanel.Children.Clear();
 
             // A UserProfile oldal betöltése

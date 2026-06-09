@@ -21,7 +21,8 @@ namespace CipoShop.UserControls
     /// Interaction logic for UserControlProfile.xaml
     /// </summary>
     public partial class UserControlProfile : UserControl
-    { 
+    {
+        private Felhasznalo currentUser;
         List<Felhasznalo> felhasznalok;
         Felhasznalo kivalasztottFelhasznalo;
         public UserControlProfile()
@@ -31,10 +32,8 @@ namespace CipoShop.UserControls
         }
         private void LoadUserData()
         {
-            // Feltételezem, hogy van egy static CurrentUser az Application-ben vagy egy SessionManager-ben
-            // Ha máshol van tárolva, módosítsd ezt az adatforrást
 
-            var currentUser = App.CurrentUser; // vagy: SessionManager.GetCurrentUser()
+            var currentUser = App.CurrentUser;
 
             if (currentUser != null)
             {
@@ -48,14 +47,19 @@ namespace CipoShop.UserControls
 
         private void EditButton_Click(object sender, System.Windows.RoutedEventArgs e)
         {
-            if(Szerepkor.Admin.ToString() != tbSzerepkorNev.Text)
+            var currentUser = App.CurrentUser;
+            if (Szerepkor.Admin.ToString() != tbSzerepkorNev.Text)
             {
                 MessageBox.Show("Csak adminisztrátorok szerkeszthetik a profiljukat.");
                 return;
             }
-            
-            // Itt nyitnál meg egy szerkesztő ablakot
-            MessageBox.Show("Szerkesztés funkció még nincs implementálva");
+            else
+            {
+                
+              ModositoAblak modositoAblak = new ModositoAblak();
+              modositoAblak.Show();
+              this.Visibility = Visibility.Collapsed; // Elrejti a profil nézetet, amíg a módosító ablak nyitva van
+            }
         }
     }
 }

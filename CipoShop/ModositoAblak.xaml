@@ -1,0 +1,52 @@
+﻿<Window x:Class="CipoShop.ModositoAblak"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CipoShop"
+        mc:Ignorable="d"
+        Title="Módosító ablak" Height="500" Width="350"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None">
+    <Window.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="LightBlue" Offset="0.0" />
+            <GradientStop Color="LightGreen" Offset="1.0" />
+        </LinearGradientBrush>
+    </Window.Background>
+    <StackPanel Width="300" Background="CadetBlue" Margin="10">
+        <TextBlock>Új felhasználónév:</TextBlock>
+        <TextBox x:Name="ujfelhasznalonevText" />
+        <TextBlock>Új teljes név:</TextBlock>
+        <TextBox x:Name="ujteljesnevText" />
+        <TextBlock>Új jelszó:</TextBlock>
+        <PasswordBox x:Name="ujjelszoText" />
+        <TextBlock>Új szerepkör</TextBlock>
+        <TextBox x:Name="ujszerepkorText"/>
+        <StackPanel>
+            <Button
+                x:Name="modBtn"
+                Width="200"
+                Foreground="White"
+                Click="modBtn_Click"
+                Content="Módosítás"
+                Visibility="Visible"
+                Margin="0, 15, 0, 0">
+                <Button.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="Green" Offset="0.5" />
+                        <GradientStop Color="DarkGreen" Offset="1.0" />
+                    </LinearGradientBrush>
+                </Button.Background>
+            </Button>
+            <Button Width="200" Content="Mégse" Margin="0, 10, 0, 0" Foreground="White" Click="Button_Click">
+                <Button.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="Red" Offset="0.4" />
+                        <GradientStop Color="DarkRed" Offset="1.0" />
+                    </LinearGradientBrush>
+                </Button.Background>
+            </Button>
+        </StackPanel>
+    </StackPanel>
+</Window>
